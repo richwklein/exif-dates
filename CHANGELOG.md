@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.1.3](https://github.com/richwklein/exif-dates/compare/v0.1.2...v0.1.3) (2026-12-03)
+
+
+### Miscellaneous Chores
+
+* **deps-dev:** update ruff requirement from &gt;=0.17.5 to &gt;=0.17.6 ([#71](https://github.com/richwklein/exif-dates/issues/71)) ([9c5d1c8](https://github.com/richwklein/exif-dates/commit/9c5d1c8ae3402d06bc6900e3692483750958bae2))
+* **deps:** bump github/codeql-action from 4.38.2 to 4.38.3 in the third-party-actions group ([#60](https://github.com/richwklein/exif-dates/issues/60)) ([12afb02](https://github.com/richwklein/exif-dates/commit/12afb02df0545804a7ffe0092cb3e56d5e8db135))
+* **deps:** bump github/codeql-action from 4.39.3 to 4.39.4 in the third-party-actions group ([#70](https://github.com/richwklein/exif-dates/issues/70)) ([f894827](https://github.com/richwklein/exif-dates/commit/f894827e87199868f8ffd6ef091ab4cd33b62110))
+* **deps:** update development tooling and actions ([#69](https://github.com/richwklein/exif-dates/issues/69)) ([c0d7879](https://github.com/richwklein/exif-dates/commit/c0d78793ec4a99097de3545523c94dd725df1f61))
+
 ## [0.1.2](https://github.com/richwklein/exif-dates/compare/v0.1.1...v0.1.2) (2026-10-04)
 
 
